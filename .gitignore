@@ -47,3 +47,8 @@ coverage/
 
 # Vercel
 .vercel
+
+# Archives / zips
+*.zip
+*.tar.gz
+*.rar
